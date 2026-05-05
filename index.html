@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Hanling Zheng</title>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <nav id="navbar">
+            <a href="index.html" class="nav-logo">HZ</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="lift.html">Life</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section id="hero">
+            <div class="hero-glow"></div>
+            <div class="hero-glow2"></div>
+            <p class="hero-eyebrow">Welcome to my little corner</p>
+            <h1>Hanling<br /><em>Zheng</em></h1>
+            <p class="hero-desc">
+                I like building small projects, capturing moments, and meeting interesting people.
+                This is my personal space on the internet —— make yourself at home!
+            </p>
+            <div class="hero-links">
+                <a href="projects.html" class="btn btn-primary">See My Projects</a>
+                <a href="about.html" class="btn btn-outline">Get to Know Me</a>
+            </div>
+            <span class="scroll-hint">Scroll</span>
+        </section>
+
+        <footer>
+            <span>@ 2026 Hanling Zheng</span>
+        </footer>
+
+        <script>
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('Scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 40));
+        </script>
+    </body>
+</html>
